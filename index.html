@@ -5,25 +5,35 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>연습 페이지</title>
 <style>
-  .blue-button {
-    background-color: #1a73e8;
+  .green-button {
+    background-color: #2e9e4f;
     color: #ffffff;
     border: none;
     border-radius: 6px;
     padding: 10px 20px;
     font-size: 16px;
     cursor: pointer;
+    margin-right: 8px;
   }
-  .blue-button:hover { background-color: #1557b0; }
+  .green-button:hover { background-color: #247c3d; }
 </style>
 </head>
 <body>
 <h1>배포 연습 4번</h1>
-<button class="blue-button" id="practice-button">눌러 보세요</button>
+<div>
+  <button class="green-button" data-number="1">눌러 보세요 1</button>
+  <button class="green-button" data-number="2">눌러 보세요 2</button>
+  <button class="green-button" data-number="3">눌러 보세요 3</button>
+  <button class="green-button" data-number="4">눌러 보세요 4</button>
+  <button class="green-button" data-number="5">눌러 보세요 5</button>
+</div>
 <p id="practice-message"></p>
 <script>
-  document.getElementById("practice-button").addEventListener("click", function () {
-    document.getElementById("practice-message").textContent = "버튼이 눌렸습니다.";
+  document.querySelectorAll(".green-button").forEach(function (button) {
+    button.addEventListener("click", function () {
+      document.getElementById("practice-message").textContent =
+        button.dataset.number + "번 버튼이 눌렸습니다.";
+    });
   });
 </script>
 </body>
