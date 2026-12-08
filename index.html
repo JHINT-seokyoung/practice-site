@@ -1,7 +1,30 @@
 <!DOCTYPE html>
 <html lang="ko">
-<head><meta charset="UTF-8"><title>연습 페이지</title></head>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>연습 페이지</title>
+<style>
+  .blue-button {
+    background-color: #1a73e8;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  .blue-button:hover { background-color: #1557b0; }
+</style>
+</head>
 <body>
-<h1>배포 연습 3번</h1>
+<h1>배포 연습 4번</h1>
+<button class="blue-button" id="practice-button">눌러 보세요</button>
+<p id="practice-message"></p>
+<script>
+  document.getElementById("practice-button").addEventListener("click", function () {
+    document.getElementById("practice-message").textContent = "버튼이 눌렸습니다.";
+  });
+</script>
 </body>
 </html>
